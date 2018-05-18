@@ -1,6 +1,3 @@
-# Enable Server Side Includes (SSI) in your local copy
-
-
 ### 1. MAMP > Preferences > Web-Server
 
 **Web Server:** Apache
