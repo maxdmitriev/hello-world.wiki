@@ -1,6 +1,6 @@
 ### Dev toolkit
 
-# Node.js / npm
+# [Node.js](https://github.com/postcss/autoprefixer) / npm
 
 npm is distributed with Node.js- which means that when you download Node.js, you automatically get npm installed on your computer.
 
@@ -10,17 +10,17 @@ Autoprefixer is the PostCSS plugin to parse CSS and add vendor prefixes to CSS r
 
 Usage:
 
-`autoprefixer-cli css/style.css autoprefixer-cli seems out-of-date or deprecated`
+`autoprefixer-cli css/style.css [autoprefixer-cli](https://www.npmjs.com/package/autoprefixer-cli) seems out-of-date or deprecated`
 
 `autoprefixer-cli -h`
 
 `npx postcss --use autoprefixer -r --no-map our-work/css/style.css`
 
-# CSScomb
+# [CSScomb](http://csscomb.com)
 
 CSScomb — sorting properties in a specific order that can be configurated
 
-`.csscomb.json` – configuration file, to be placed into:
+[.csscomb.json](https://github.com/maxdmitriev/hello-world/blob/master/_.csscomb.json) – configuration file, to be placed into:
 
 `/Users/username/.csscomb.json`
 Usage:
