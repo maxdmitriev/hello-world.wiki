@@ -10,7 +10,7 @@ Autoprefixer is the PostCSS plugin to parse CSS and add vendor prefixes to CSS r
 
 ### Usage:
 
-`autoprefixer-cli css/style.css [autoprefixer-cli](https://www.npmjs.com/package/autoprefixer-cli) seems out-of-date or deprecated`
+`autoprefixer-cli css/style.css` [autoprefixer-cli](https://www.npmjs.com/package/autoprefixer-cli) seems out-of-date or deprecated
 
 `autoprefixer-cli -h`
 
