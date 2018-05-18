@@ -12,9 +12,6 @@ _npm is distributed with Node.js- which means that when you download Node.js, yo
 
 ### Usage:
 
-~~autoprefixer-cli css/style.css~~ [autoprefixer-cli](https://www.npmjs.com/package/autoprefixer-cli) seems out-of-date or deprecated
-
-~~autoprefixer-cli -h~~
 ```
 npx postcss --use autoprefixer -r --no-map our-work/css/style.css
 
