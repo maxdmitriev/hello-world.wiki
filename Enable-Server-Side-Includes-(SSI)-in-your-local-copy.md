@@ -31,7 +31,7 @@ Options Indexes FollowSymLinks Includes
 ```
 
 ### Usage:
-Content-inside "file.inc" could be shared now
+Content inside "file.inc" could be shared now
 
 ```html
 
