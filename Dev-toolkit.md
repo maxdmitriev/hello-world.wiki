@@ -24,7 +24,7 @@ npx postcss --use autoprefixer -r --no-map our-work/css/style.css
 [CSScomb](http://csscomb.com) — sorting properties in a specific order that can be [configurated](https://github.com/csscomb/csscomb.js/blob/dev/doc/options.md#sort-order-fallback)
 
 
-[Configuration file](https://github.com/maxdmitriev/hello-world/blob/master/~.csscomb.json), to be placed into: 
+[Configuration file](https://github.com/maxdmitriev/hello-world/blob/master/_.csscomb.json), to be placed into: 
 ```
 /Users/username/.csscomb.json
 ```
@@ -51,4 +51,4 @@ To be set in a file that’s read when you open Terminal:
 ~/.bash_profile
 ````
 
-[.bash_profile](https://github.com/maxdmitriev/hello-world/blob/master/~.bash_profile) example
+[.bash_profile](https://github.com/maxdmitriev/hello-world/blob/master/_.bash_profile) example
