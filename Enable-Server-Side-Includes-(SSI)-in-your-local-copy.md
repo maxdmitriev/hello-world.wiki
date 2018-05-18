@@ -31,7 +31,10 @@ Options Indexes FollowSymLinks Includes
 ```
 
 ### Usage:
+Content-inside "file.inc" could be shared now
 
 ```html
+<div class="my-normal-code">Lorem Ipsum</div>
 <!--#include virtual="/path-to-your/file.inc"-->
+
 ```
