@@ -1,5 +1,3 @@
-# Setup WordPress Locally with MAMP Nginx server
-
 To fix 404 error issue when changing the permalink settings in Wordpress when using MAMP with Nginx server
 
 Add  Following line:
