@@ -16,7 +16,7 @@ Autoprefixer is the PostCSS plugin to parse CSS and add vendor prefixes to CSS r
 
 CSScomb — sorting properties in a specific order that can be configurated
 
-[.csscomb.json](https://github.com/maxdmitriev/hello-world/blob/master/_.csscomb.json) – configuration file, to be placed into:
+[Configuration file](https://github.com/maxdmitriev/hello-world/blob/master/_.csscomb.json), to be placed into: 
 
 `/Users/username/.csscomb.json`
 
