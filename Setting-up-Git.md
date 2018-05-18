@@ -1,8 +1,8 @@
 ```
 
 git init
-git config user.name "Thomas Anderson";
-git config user.email "thomas.anderson@example.com";
+git config user.name "Max Dmitriev";
+git config user.email "max.dmitriev@example.com";
 git config user.name; git config user.email
 git remote add origin https://github.com/maxdmitriev/hello-world.git
 git remote -v
