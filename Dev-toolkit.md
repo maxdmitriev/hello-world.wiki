@@ -10,7 +10,9 @@ Autoprefixer is the PostCSS plugin to parse CSS and add vendor prefixes to CSS r
 
 ### Usage:
 
-`npx postcss --use autoprefixer -r --no-map our-work/css/style.css`
+`
+npx postcss --use autoprefixer -r --no-map our-work/css/style.css
+`
 
 # [CSScomb](http://csscomb.com)
 
@@ -22,15 +24,19 @@ CSScomb — sorting properties in a specific order that can be configurated
 
 ### Usage:
 
-`csscomb css/style.css`
+`
+csscomb css/style.css
+`
 
 # Command Line Aliases
 
 Aliases/shortcuts for Autoprefixer and CSScomb commands:
 
-`alias ap="npx postcss --use autoprefixer -r --no-map"`
+`
+alias ap="npx postcss --use autoprefixer -r --no-map"
 
-`alias comb="csscomb"`
+alias comb="csscomb"
+`
 
 
 To be set in a file that’s read when you open Terminal:
