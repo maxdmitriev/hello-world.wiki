@@ -8,7 +8,7 @@ npm is distributed with Node.js- which means that when you download Node.js, you
 
 Autoprefixer is the PostCSS plugin to parse CSS and add vendor prefixes to CSS rules using values from Can I Use.
 
-Usage:
+### Usage:
 
 `autoprefixer-cli css/style.css [autoprefixer-cli](https://www.npmjs.com/package/autoprefixer-cli) seems out-of-date or deprecated`
 
@@ -23,7 +23,8 @@ CSScomb — sorting properties in a specific order that can be configurated
 [.csscomb.json](https://github.com/maxdmitriev/hello-world/blob/master/_.csscomb.json) – configuration file, to be placed into:
 
 `/Users/username/.csscomb.json`
-Usage:
+
+### Usage:
 
 `csscomb css/style.css`
 
