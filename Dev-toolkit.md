@@ -51,3 +51,4 @@ To be set in a file that’s read when you open Terminal:
 ~/.bash_profile
 ````
 
+[.bash_profile](https://github.com/maxdmitriev/hello-world/blob/master/_.bash_profile) example
