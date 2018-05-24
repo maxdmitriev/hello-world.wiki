@@ -55,3 +55,9 @@ To be set in a file that’s read when you open Terminal:
 ```
 sudo npm -g install js-beautify
 ```
+### Usage:
+
+```
+js-beautify -r
+```
+
