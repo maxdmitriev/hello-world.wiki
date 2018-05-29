@@ -9,9 +9,9 @@ Once the scrolling text stops, a prompt appears. At the prompt, type each of the
 /sbin/mount -uw /
 
 rm /var/db/.AppleSetupDone
-````
-reboot
 
+reboot
+````
 Please make sure that there is no space between / and .AppleSetupDone.
 
 After entering the last command, the Mac restarts and the Setup Assistant appears. Use Setup Assistant to create a new administrator account. You have to use a different name for this account than what is already being used. But once you have created this account, you can log-in under it, and then use it to change the administrative access of your original account. And once you’ve done that, you can delete the old account.
