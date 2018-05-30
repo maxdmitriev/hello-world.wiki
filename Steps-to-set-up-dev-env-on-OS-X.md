@@ -1,5 +1,3 @@
-# Steps to set up dev env on **OS X**
-
 ## Dependencies
 You'll need java 1.8 (not 1.9 or 10), gradle, grails, PostgreSQL
 
