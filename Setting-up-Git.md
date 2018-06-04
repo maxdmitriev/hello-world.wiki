@@ -14,7 +14,7 @@ git add .
 git status
 git commit -m "First commit"
 git push -u origin master
-    __or__
+_or_
 git push -u origin my_other_branch
 
 
