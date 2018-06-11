@@ -14,8 +14,15 @@ git add .
 git status
 git commit -m "First commit"
 git push -u origin master
-    or
+    OR
 git push -u origin my_other_branch
+
+
+SEE LOCAL BRANCHES
+git branch
+
+SWITCH INTO ANOTHER LOCAL BRANCH
+git checkout my_other_branch
 
 
 
