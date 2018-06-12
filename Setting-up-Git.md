@@ -25,6 +25,15 @@ SWITCH INTO ANOTHER LOCAL BRANCH
 git checkout my_other_branch
 
 
+SEE REMOTE BRANCHES
+git branch -avv
+
+
+CHECKOUT REMOTE BRANCH
+git fetch
+git checkout -b my_remote_branch
+
+
 
 git pull origin master
 
