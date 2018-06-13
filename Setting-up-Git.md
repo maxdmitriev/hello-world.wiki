@@ -36,8 +36,21 @@ git checkout -b my_remote_branch
 RESOLVE MERGING ISSUE
 git merge --abort
 
+"Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit."
+
+press "i"
+write your merge message
+press "esc"
+write ":wq"
+then press enter
+
 REMOVE BRANCH LOCALY ONLY
+git branch -d my_branch
+    OR ("-D" mean force)
 git branch -D my_branch
+
+
 
 git pull origin master
 
