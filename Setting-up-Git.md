@@ -36,6 +36,9 @@ git checkout -b my_remote_branch
 RESOLVE MERGING ISSUE
 git merge --abort
 
+REMOVE BRANCH LOCALY ONLY
+git branch -D my_branch
+
 git pull origin master
 
 ```
