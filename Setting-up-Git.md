@@ -33,7 +33,8 @@ CHECKOUT REMOTE BRANCH
 git fetch
 git checkout -b my_remote_branch
 
-
+RESOLVE MERGING ISSUE
+git merge --abort
 
 git pull origin master
 
