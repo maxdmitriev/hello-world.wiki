@@ -31,6 +31,15 @@ npx postcss --use autoprefixer -r --no-map our-work/css/style.css
 csscomb css/style.css
 ```
 
+## HTML, CSS, JS File Formatting
+```
+sudo npm -g install js-beautify
+```
+### Usage:
+
+```
+js-beautify -r
+```
 
 
 ## Command Line Aliases
@@ -51,13 +60,4 @@ To be set in a file that’s read when you open Terminal:
 [.bash_profile](https://github.com/maxdmitriev/hello-world/blob/master/_.bash_profile) example
 
 
-## HTML, CSS, JS File Formatting
-```
-sudo npm -g install js-beautify
-```
-### Usage:
-
-```
-js-beautify -r
-```
 
